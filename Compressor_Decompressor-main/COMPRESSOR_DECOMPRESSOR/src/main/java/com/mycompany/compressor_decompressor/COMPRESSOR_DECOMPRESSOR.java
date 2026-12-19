@@ -6,7 +6,7 @@ package com.mycompany.compressor_decompressor;
 
 /**
  *
- * @author Nitish Kumar
+ * @author Raunak Pratap Singh
  */
 public class COMPRESSOR_DECOMPRESSOR {
 
